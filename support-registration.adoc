@@ -7,7 +7,7 @@ summary: NetAppテクニカル サポートでサポート ケースを開く前
 = NetApp Workload Factory for VMware のサポートに登録する
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -53,7 +53,7 @@ NSS アカウントをお持ちのNetApp のお客様の場合は、 NetAppコ�
 [リソース]ページに、アカウントがサポートに登録されていることが表示されます。
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-support-registration.png["アカウントのシリアル番号、緑のチェックボックス、サポート登録済みのテキストを示すスクリーンショット。"]
+image:screenshot-support-registration.png["アカウントのシリアル番号、緑のチェックボックス、サポート登録済みのテキストを示すスクリーンショット。"]
 
 +
 NetAppコンソール ログインにNetAppサポート サイト アカウントを関連づけていない場合、他のNetAppコンソール ユーザーには同じサポート登録ステータスが表示されません。ただし、これはNetAppアカウントがサポートに登録されていないことを意味するものではありません。アカウント内の 1 人のユーザーがこれらの手順を実行していれば、アカウントは登録済みになります。
@@ -91,7 +91,7 @@ NetAppコンソール ログインにNetAppサポート サイト アカウン�
 
 . [Support Resources]ページでアカウントIDのシリアル番号を確認します。
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-serial-number.png["[ ヘルプ ] メニューのスクリーンショット。サポートは最初に表示されるオプションです"]
+image:screenshot-serial-number.png["[ ヘルプ ] メニューのスクリーンショット。サポートは最初に表示されるオプションです"]
 
 . [I am not a registered NetApp Customer]に移動して https://register.netapp.com["ネットアップサポート登録サイト"^] 選択します。
 . 必須フィールドに入力します（赤いアスタリスクのフィールド）。
